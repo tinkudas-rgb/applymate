@@ -43,11 +43,11 @@ show its evidence.
 ## Run it
 
 1. Create a free Gemini key at https://aistudio.google.com/apikey
-2. Create a free Cloudflare Worker, paste `worker.js`, put your key on line 2, Deploy
-3. Open `index.html` and paste the worker URL into the Proxy URL row, click Save
+2. Create a free Cloudflare Worker, paste `worker-app.js`, put your key on line 3, Deploy
+3. Open the Worker's URL. That URL is the app, so there is nothing to install
 
 ## Tools and AI disclosure
 
 - Google Gemini API for all model calls
 - Cloudflare Workers for the proxy
-- Claude (Anthropic) was used as an AI coding assistant for parts of the code and the CSS
+- An AI coding assistant, Instinct, was used to write parts of the code and the CSS
