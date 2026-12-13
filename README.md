@@ -56,8 +56,20 @@ show its evidence.
 2. Create a free Cloudflare Worker, paste `worker-app.js`, put your key on line 3, Deploy
 3. Open the Worker's URL. That URL is the app, so there is nothing to install
 
+## What the demo video shows
+
+1. Paste a job listing and your profile
+2. Click Analyse
+3. First pass: read the listing
+4. Second pass: every claim must quote your profile
+5. Score, gaps and the application email
+
 ## Tools and AI disclosure
 
 - Google Gemini API for all model calls
 - Cloudflare Workers for the proxy
-- An AI coding assistant, Instinct, was used to write parts of the code and the CSS
+- The code and CSS were written by an AI coding assistant, Instinct, working from my
+  instructions and design decisions. I chose the idea, the two-pass verification design and what
+  the app should do, reviewed the code, deployed it and tested it on real listings. The demo video
+  was recorded from the live app by the same assistant, and the README was written the same way.
+- The Gemini API key lives only in the Cloudflare Worker, never in this repo
