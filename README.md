@@ -5,6 +5,16 @@ actually meet, which you do not, and writes the application email.
 
 Built for the Edvinci AI Hackathon 2026, Open Innovation track.
 
+## How it was built, and why it runs anywhere
+
+No framework, no build step, no Flutter, no Android or iOS toolchain. The whole app is one HTML file
+with plain JavaScript, so any machine that has a browser can run it, a low-end laptop included. The
+only server-side piece is one Cloudflare Worker, free to create, which keeps the Gemini API key out
+of the browser. Nothing to install, no SDK, no emulator, no package manager.
+
+That was the point: the hard part of an app like this is the checking, not the tooling, so the
+tooling was kept to the two things every machine already has, a browser and a URL.
+
 ## The problem
 
 Applying for internships means reading dozens of listings that mostly do not fit, and rewriting the
