@@ -43,6 +43,8 @@ Two passes, not one prompt:
 The point of the second pass is that a single model call will happily flatter you. This one has to
 show its evidence.
 
+Why not just paste the listing into a chat window? Because a chat answers once and forgets, and it is built to be agreeable. ApplyMate keeps every analysis it has run, so when your profile improves it re-runs the old listings and tells you which ones you have just become eligible for. That list of jobs you have newly become ready for is the thing a single chat cannot give you.
+
 ## Stack
 
 - One HTML file with vanilla JavaScript, no build step, no framework
